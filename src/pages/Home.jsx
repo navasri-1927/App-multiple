@@ -1,7 +1,8 @@
 const Home = () => {
     return (
-        <div style={{ padding: "20px" }}>
-            <h2>🍽️ Food App</h2>
+        <div className="container">
+            <h2>🍽️ Premium Food App</h2>
+            <p>Choose your favorite dish</p>
 
             <ul>
                 <li>Pizza 🍕</li>

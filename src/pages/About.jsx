@@ -1,8 +1,8 @@
 const About = () => {
     return (
-        <div style={{ padding: "20px" }}>
+        <div className="container">
             <h2>About</h2>
-            <p>This is a simple food application using React Router.</p>
+            <p>This is a simple food app using React Router.</p>
         </div>
     );
 };

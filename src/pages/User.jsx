@@ -1,12 +1,10 @@
-import { useParams } from "react-router-dom";
-
 const User = () => {
-    const { id } = useParams();
-
     return (
-        <div style={{ padding: "20px" }}>
-            <h2>User Page</h2>
-            <p>User ID: {id}</p>
+        <div className="container">
+            <div className="user-card">
+                <h2>User Profile</h2>
+                <p>Welcome back! Enjoy your meals 🍽️</p>
+            </div>
         </div>
     );
 };
